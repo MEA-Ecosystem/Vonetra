@@ -27,9 +27,10 @@ dinyatakan tunduk pada "MEA Ecosystem License", melalui salah satu dari:
   jelas lain dari MEA Ecosystem bahwa karya tersebut dirilis di bawah
   lisensi ini).
 
-Contoh penerapan: dataset [Pustaka](https://huggingface.co/datasets/meaecosystem/pustaka)
-dan model Siesta secara eksplisit dirilis terbuka di bawah lisensi ini
-(lihat addendum masing-masing). Sebaliknya, kode produk seperti
+Contoh penerapan: [dataset Pustaka](https://huggingface.co/datasets/meaecosystem/pustaka)
+dirilis terbuka dengan kewajiban atribusi. Model Siesta pada dasarnya
+**tertutup**, kecuali model tertentu yang secara eksplisit dirilis terbuka
+lewat addendum atau pernyataan resmi. Sebaliknya, kode produk seperti
 Forgelyx, aset desain (logo, ikon), dan konten produk pada umumnya
 **tetap tertutup** — kehadiran dokumen ini di suatu repositori teknis
 MEA Ecosystem (misalnya untuk keperluan referensi internal) **tidak**
@@ -194,9 +195,10 @@ subject to the "MEA Ecosystem License", through either of:
   `ADDENDUM-SIESTA.md`, or another clear statement from MEA Ecosystem
   that the work is released under this license).
 
-Example application: the [Pustaka](https://huggingface.co/datasets/meaecosystem/pustaka)
-dataset and the Siesta model are explicitly released as open under
-this license (see their respective addenda). Conversely, product code
+Example application: the [Pustaka dataset](https://huggingface.co/datasets/meaecosystem/pustaka)
+is openly released, subject to attribution. Siesta models are **closed** by
+default, except for specific models explicitly released as open through an
+addendum or an official statement. Conversely, product code
 such as Forgelyx, design assets (logos, icons), and product content in
 general **remain closed** — the presence of this document in a MEA
 Ecosystem technical repository (for example, for internal reference
